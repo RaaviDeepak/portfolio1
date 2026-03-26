@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raavi Deepak | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Raavi Deepak, a Computer Science student passionate about AI, ML, and software development.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://wiztoonz.com/wp-content/uploads/2022/04/Blog-Post-Portfolio.jpg" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Background Animation -->
+    <div class="background-container">
+        <div class="gradient-blob blob-1"></div>
+        <div class="gradient-blob blob-2"></div>
+        <div class="gradient-blob blob-3"></div>
+        <!-- Creative Animated Particles -->
+        <ul class="floating-particles">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-nav">
+        <div class="nav-content">
+            <a href="#" class="logo">Portfolio<span class="highlight">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls" style="display: flex; gap: 1rem; align-items: center;">
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container wrapper">
+            <div class="hero-content reveal-left">
+                <p class="greeting" id="type-greeting"></p>
+                <h1 class="hero-title glitter-shine" id="type-title"></h1>
+                <h2 class="hero-subtitle">
+                    <span class="animated-text glitter-shine" id="type-subtitle-1"></span>
+                    <span class="separator" id="type-sep-1"></span>
+                    <span class="animated-text glitter-shine" id="type-subtitle-2"></span>
+                    <span class="separator" id="type-sep-2"></span>
+                    <span id="type-subtitle-3"></span>
+                </h2>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#resume" class="btn btn-secondary">Download Resume</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/RaaviDeepak" target="_blank" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/raavi-deepak" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:raavideepak5@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image reveal-right">
+                <div class="image-wrapper" id="profile-upload-wrapper" title="Click to replace photo">
+                    <!-- Profile Image -->
+                    <img src="https://wiztoonz.com/wp-content/uploads/2022/04/Blog-Post-Portfolio.jpg"
+                        alt="Raavi Deepak" id="profile-img">
+
+                    <!-- Upload Overlay -->
+                    <div class="upload-overlay">
+                        <i class="fas fa-camera"></i>
+                        <span>Change Photo</span>
+                    </div>
+
+                    <!-- Hidden File Input -->
+                    <input type="file" id="profile-upload-input" accept="image/*" style="display: none;">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-header reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="about-content reveal-up">
+            <div class="about-text glass-card">
+                <p>I am a dynamic <strong>Computer Science Engineering Student</strong> specializing in <strong>AI &
+                        ML</strong>, with a profound passion for software development and solving intricate problems.
+                </p>
+                <br>
+                <p>My journey in technology is driven by an insatiable curiosity for algorithms, machine learning
+                    models, and building real-world applications that leverage data to create impactful solutions. I
+                    continuously strive to bridge the gap between theoretical knowledge and practical implementations.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creative Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Skills & Frameworks</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="creative-skills-grid wrapper">
+            <div class="creative-skill-card glass-card reveal-up" style="--accent: var(--neon-blue);">
+                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                <h3>Python</h3>
+                <p>Data Science & AI</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-width="90%"></div>
+                </div>
+            </div>
+            <div class="creative-skill-card glass-card reveal-up"
+                style="--accent: var(--neon-purple); transition-delay: 100ms;">
+                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                <h3>Java & C++</h3>
+                <p>Core Programming</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-width="85%"></div>
+                </div>
+            </div>
+            <div class="creative-skill-card glass-card reveal-up"
+                style="--accent: var(--neon-cyan); transition-delay: 200ms;">
+                <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                <h3>Machine Learning</h3>
+                <p>Pandas, NumPy, Scikit</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-width="80%"></div>
+                </div>
+            </div>
+            <div class="creative-skill-card glass-card reveal-up" style="--accent: #ff0055; transition-delay: 300ms;">
+                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                <h3>Web Dev</h3>
+                <p>HTML, CSS, JS</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-width="85%"></div>
+                </div>
+            </div>
+            <div class="creative-skill-card glass-card reveal-up" style="--accent: #ffaa00; transition-delay: 400ms;">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <h3>Databases</h3>
+                <p>MySQL, SQL</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-width="75%"></div>
+                </div>
+            </div>
+            <div class="creative-skill-card glass-card reveal-up" style="--accent: #00ff66; transition-delay: 500ms;">
+                <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                <h3>Dev Tools</h3>
+                <p>Git, VS Code, Jupyter</p>
+                <div class="skill-level">
+                    <div class="level-fill" data-width="100%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="projects-grid wrapper">
+            <!-- Project 1 -->
+            <div class="project-card glass-card reveal-up">
+                <div class="project-content">
+                    <div class="project-type">Desktop Application</div>
+                    <h3 class="project-title">Library Tracker System</h3>
+                    <p class="project-desc">A robust Java Swing GUI application designed to streamline library
+                        operations, including book tracking, borrower management, and seamless transaction processing.
+                    </p>
+                    <div class="project-tech">
+                        <span>Java</span>
+                        <span>Swing</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link" title="Source Code"><i class="fab fa-github"></i> Source</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-card reveal-up" style="transition-delay: 100ms;">
+                <div class="project-content">
+                    <div class="project-type">Optimization Platform</div>
+                    <h3 class="project-title">Bee Colony Optimization</h3>
+                    <p class="project-desc">An interactive web-based platform for visualizing the Artificial Bee Colony
+                        optimization algorithm, helping users understand swarm intelligence mechanics.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Web Interface</span>
+                        <span>Algorithms</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    <a href="#" class="project-link" title="Source Code"><i class="fab fa-github"></i> Source</a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass-card reveal-up" style="transition-delay: 200ms;">
+                <div class="project-content">
+                    <div class="project-type">Web Application</div>
+                    <h3 class="project-title">Fitness Tracker Web App</h3>
+                    <p class="project-desc">A full-stack fitness tracking application enabling users to log their
+                        workouts, establish personal goals, and visualize progress through insightful analytics.</p>
+                    <div class="project-tech">
+                        <span>HTML/CSS/JS</span>
+                        <span>Full-Stack</span>
+                        <span>Analytics</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    <a href="#" class="project-link" title="Source Code"><i class="fab fa-github"></i> Source</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expanded Resume & Journey Section -->
+    <section id="resume" class="section">
+        <div class="section-header reveal">
+            <h2 class="section-title">My Journey</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="resume-container wrapper">
+            <!-- Education Timeline -->
+            <div class="resume-column reveal-left">
+                <div class="section-header align-left">
+                    <h3 class="section-title" style="font-size: 2rem;">Education</h3>
+                    <div class="underline align-left-underline"></div>
+                </div>
+
+                <div class="creative-timeline">
+                    <div class="timeline-event glass-card tilt-effect">
+                        <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="timeline-date">2023 - Present</div>
+                        <h4 class="timeline-title">B.Tech CSE (AI & ML)</h4>
+                        <div class="timeline-subtitle">Lovely Professional University</div>
+                        <p class="timeline-text">Focusing on advanced machine learning algorithms, deep learning
+                            structures, and scalable software architectures. Active member of competitive programming
+                            clubs.</p>
+                        <ul class="timeline-tags">
+                            <li>CGPA: 7.7</li>
+                            <li>AI Research</li>
+                            <li>Full-Stack</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-event glass-card tilt-effect">
+                        <div class="timeline-icon"><i class="fas fa-school"></i></div>
+                        <div class="timeline-date">2021 - 2023</div>
+                        <h4 class="timeline-title">Higher Secondary Education</h4>
+                        <div class="timeline-subtitle">Sri chaitanya colleage</div>
+                        <p class="timeline-text">Majored in Physics, Chemistry, and Mathematics with a strong emphasis
+                            on analytical problem-solving and foundational computer science.</p>
+                        <ul class="timeline-tags">
+                            <li>Percentage: 92%</li>
+                            <li>Science Fair Winner</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievements -->
+            <div class="resume-column reveal-right">
+                <div class="section-header align-left">
+                    <h3 class="section-title" style="font-size: 2rem;">Achievements</h3>
+                    <div class="underline align-left-underline"></div>
+                </div>
+
+                <div class="achievements-showcase">
+                    <div class="achievement-box glass-card tilt-effect">
+                        <div class="achievement-glow" style="--glow-color: #ffd700;"></div>
+                        <i class="fas fa-trophy award-icon big-icon" style="color: #ffd700;"></i>
+                        <div class="achievement-info">
+                            <h4>3rd Place - Binary Blitz</h4>
+                            <p>Its an Website Design Hackathon. Developed an innovative accessible platform interface.
+                            </p>
+                            <span class="achievement-date">2024</span>
+                        </div>
+                    </div>
+                    <div class="achievement-box glass-card tilt-effect">
+                        <div class="achievement-glow" style="--glow-color: var(--neon-cyan);"></div>
+                        <i class="fas fa-medal award-icon big-icon" style="color: var(--neon-cyan);"></i>
+                        <div class="achievement-info">
+                            <h4>Java Validation Expert</h4>
+                            <p>Ranked 5 Star on HackerRank Globally for algorithmic problem solving in Java.</p>
+                            <span class="achievement-date">2025</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Certifications Full Width -->
+        <div class="certifications-section wrapper reveal-up" style="margin-top: 6rem;">
+            <div class="section-header text-center">
+                <h3 class="section-title" style="font-size: 2.2rem;">Certifications </h3>
+                <div class="underline"></div>
+            </div>
+
+            <div class="cert-showcase-grid">
+                <div class="premium-cert-card glass-card tilt-effect">
+                    <div class="cert-header">
+                        <i class="fas fa-robot cert-accent-icon" style="color: var(--neon-blue);"></i>
+                        <span class="cert-platform">Infosys Springboard</span>
+                    </div>
+                    <h4>ChatGPT Prompt Engineering</h4>
+                    <p>Mastered advanced prompting techniques, zero-shot learning, and generative AI workflow
+                        optimizations.</p>
+                    <a href="#" class="cert-link">Verify Credential <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="premium-cert-card glass-card tilt-effect">
+                    <div class="cert-header">
+                        <i class="fas fa-network-wired cert-accent-icon" style="color: var(--neon-purple);"></i>
+                        <span class="cert-platform">Coursera</span>
+                    </div>
+                    <h4>Computer Networking</h4>
+                    <p>Comprehensive understanding of TCP/IP, OSI models, routing algorithms, and network security
+                        protocols.</p>
+                    <a href="#" class="cert-link">Verify Credential <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="premium-cert-card glass-card tilt-effect">
+                    <div class="cert-header">
+                        <i class="fab fa-python cert-accent-icon" style="color: #ffb800;"></i>
+                        <span class="cert-platform">HackerRank</span>
+                    </div>
+                    <h4>Python Programming Advanced</h4>
+                    <p>Verified skills in advanced Python data structures, algorithms, and object-oriented concepts.</p>
+                    <a href="#" class="cert-link">Verify Credential <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="premium-cert-card glass-card tilt-effect">
+                    <div class="cert-header">
+                        <i class="fab fa-html5 cert-accent-icon" style="color: #ff4700;"></i>
+                        <span class="cert-platform">FreeCodeCamp</span>
+                    </div>
+                    <h4>HTML, CSS & JS Mastery</h4>
+                    <p>Advanced responsive web design principles, modern CSS features, and highly interactive JavaScript
+                        programming.</p>
+                    <a href="#" class="cert-link">Verify Credential <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="contact-container wrapper reveal-up">
+            <div class="contact-info glass-card">
+                <h3>Let's Connect</h3>
+                <p>I'm constantly exploring new opportunities and seeking challenging problems to solve. Whether you
+                    have an inquiry or just want to connect, feel free to reach out!</p>
+
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:raavideepak5@gmail.com">raavideepak5@gmail.com</a>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://linkedin.com/in/raavi-deepak" target="_blank">linkedin.com/in/raavi-deepak</a>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/RaaviDeepak" target="_blank">github.com/RaaviDeepak</a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form glass-card"
+                onsubmit="event.preventDefault(); alert('Message sent functionality requires backend!');">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" required placeholder="Hello Raavi..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                        class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Traveling Theme Toggle -->
+    <div class="theme-toggle-fixed" title="Toggle Dark/Light Mode">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content wrapper">
+            <p>&copy; <span id="year"></span> Raavi Deepak. Engineered with passion.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/RaaviDeepak" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/raavi-deepak" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
